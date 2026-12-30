@@ -110,3 +110,13 @@ footer{border-top:1px solid #2c2412;padding-top:24px;text-align:center;color:#cf
   .ticker{gap:10px;font-size:13px}
   .grand{font-size:17px}
 }
+
+/* QA 2026-12-30: phone tap targets */
+.nav a,.channels a,.branch a{display:inline-flex;align-items:center;min-height:44px}
+.chip,.lang,.cartbtn,.gold-btn{min-height:44px}
+.linkbtn{min-height:44px;display:inline-flex;align-items:center}
+.qty button{width:40px;height:40px}
+.slider input[type=range],.mini-calc input[type=range]{height:36px}
+.faq summary{min-height:44px;display:flex;align-items:center}
+.co-form .radio{min-height:44px}
+.co-form .radio input{width:20px;height:20px;flex:none}
